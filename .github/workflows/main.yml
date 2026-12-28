@@ -26,6 +26,8 @@ jobs:
       contents: read
       pages: write
       id-token: write
+    env:
+      HTTP_PROXY: ${{ secrets.HTTP_PROXY }}
     outputs:
       source_sha: ${{ steps.source.outputs.sha }}
       pages_base_url: ${{ steps.generate.outputs.pages_base_url }}
