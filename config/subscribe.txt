@@ -2,7 +2,7 @@
 # 支持设置UA：https://xxx.com/subscribe.m3u UA="xxx"
 # This is a list of subscription sources, with one subscription address per line
 # Supports setting UA: https://xxx.com/subscribe.m3u UA="xxx"
-
+http://www.52top.com.cn:678/downloads/migu.txt
 https://raw.giteeusercontent.com/gcqi/tv/raw/main/tv.txt
 
 
